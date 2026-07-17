@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KlooCode</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>
+      // Ocultar loader apenas el DOM esté listo, sin esperar a módulos
+      document.addEventListener('DOMContentLoaded', () => {
+        document.getElementById('page-loader')?.classList.add('hidden');
+      });
+    </script>
+  </head>
+  <body>
+    <div class="loader" id="page-loader">
+      <div class="loader-ring"></div>
+    </div>
+
+    <div class="app-shell">
+      <section id="auth-view" class="auth-view">
+        <div class="auth-card">
+          <div class="auth-card__hero">
+            <div style="display: flex; align-items: center; gap: 12px; justify-content: center;">
+              <img src="assets/images/kloocode-logo.png" alt="KlooCode" style="width:150px;height:150px;border-radius:12px;" loading="lazy" />
+              <h1 style="margin: 0;">KlooCode</h1>
+            </div>
+            <p>Aprende Java, JavaScript y Python con una experiencia guiada, clara y motivadora.</p>
+          </div>
+          <div class="auth-card__form">
+            <div class="auth-switch" id="auth-switch">
+              <button class="auth-switch__btn active" data-mode="login">Iniciar sesión</button>
+              <button class="auth-switch__btn" data-mode="register">Registrarse</button>
+            </div>
+            <form id="auth-form" class="auth-form">
+              <div id="register-fields" class="hidden">
+                <label>
+                  Nombre
+                  <input type="text" name="firstName" placeholder="Tu nombre" />
+                </label>
+                <label>
+                  Apellido
+                  <input type="text" name="lastName" placeholder="Tu apellido" />
+                </label>
+              </div>
+              <label>
+                Correo electrónico
+                <input type="email" name="email" placeholder="tu@correo.com" required />
+              </label>
+              <label>
+                Contraseña
+                <input type="password" name="password" placeholder="••••••••" required />
+              </label>
+              <button type="submit" class="btn btn--primary">Continuar</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <div id="dashboard-view" class="dashboard-view hidden">
+          <aside class="sidebar">
+          <div class="sidebar__brand">
+            <img src="assets/images/kloocode-logo.png" alt="KlooCode" style="width:44px;height:44px;border-radius:8px;" loading="lazy" />
+            <div>
+              <h2>KlooCode</h2>
+              <p>Aprendizaje práctico</p>
+            </div>
+          </div>
+          <nav class="sidebar__nav" id="sidebar-nav">
+            <button class="nav-item active" data-nav="home">
+              <span>🏠</span>
+              <span>Inicio</span>
+            </button>
+            <button class="nav-item" data-nav="courses">
+              <span>📚</span>
+              <span>Cursos</span>
+            </button>
+            <button class="nav-item" data-nav="progress">
+              <span>📈</span>
+              <span>Mi progreso</span>
+            </button>
+            <button class="nav-item" data-nav="profile">
+              <span>👤</span>
+              <span>Perfil</span>
+            </button>
+            <button class="nav-item" data-nav="settings">
+              <span>⚙️</span>
+              <span>Configuración</span>
+            </button>
+            <button class="nav-item nav-item--danger" data-nav="logout">
+              <span>🚪</span>
+              <span>Cerrar sesión</span>
+            </button>
+          </nav>
+        </aside>
+
+        <div class="main-panel">
+          <header class="topbar">
+            <div>
+              <p class="eyebrow">Plataforma educativa</p>
+              <h3 id="page-title">Inicio</h3>
+            </div>
+            <div class="profile-menu">
+              <button class="profile-toggle" id="profile-toggle">
+                <img id="profile-avatar" src="assets/images/default-avatar.svg" alt="Foto de perfil" loading="lazy" />
+                <span id="profile-name">Usuario</span>
+                <span>▾</span>
+              </button>
+              <div class="profile-dropdown hidden" id="profile-dropdown">
+                <button data-action="profile">Mi perfil</button>
+                <button data-action="change-photo">Cambiar foto de perfil</button>
+                <button data-action="change-name">Cambiar nombre visible</button>
+                <button data-action="change-password">Cambiar contraseña</button>
+                <button data-action="logout">Cerrar sesión</button>
+              </div>
+            </div>
+          </header>
+
+          <main id="main-content" class="content"></main>
+        </div>
+      </div>
+    </div>
+
+    <div id="notifications"></div>
+    <script type="module" src="assets/js/main.js"></script>
+  </body>
+</html>

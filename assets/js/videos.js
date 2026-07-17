@@ -1,0 +1,142 @@
+export class VideoManager {
+  constructor() {
+    this.videos = {
+      java: {
+        default: 'https://www.youtube.com/embed/6q7wHs6cH6Y',
+        introducción: 'https://www.youtube.com/embed/6q7wHs6cH6Y',
+        variables: 'https://www.youtube.com/embed/uzSkuQaVG0M',
+        'tipos de datos': 'https://www.youtube.com/embed/VamL5a0gyy8',
+        'entrada de datos': 'https://www.youtube.com/embed/9IrGStR7h-E',
+        'salida de datos': 'https://www.youtube.com/embed/bs6ZJXeU1zY',
+        operadores: 'https://www.youtube.com/embed/vMqPXYg_G2U',
+        if: 'https://www.youtube.com/embed/tE-a1tH-Iq4',
+        'if else': 'https://www.youtube.com/embed/wMSKQb6-iEk',
+        elif: 'https://www.youtube.com/embed/oN1ZbLnf5k8',
+        switch: 'https://www.youtube.com/embed/HEOdd2RnAko',
+        while: 'https://www.youtube.com/embed/Vl9asbaZFZg',
+        'do while': 'https://www.youtube.com/embed/yAV2mizEaj8',
+        for: 'https://www.youtube.com/embed/V7U96RG6MPE',
+        foreach: 'https://www.youtube.com/embed/5MOav1gU7Mg',
+        break: 'https://www.youtube.com/embed/V0sI-sdX6Ko',
+        continue: 'https://www.youtube.com/embed/5sQGb3e1jBo',
+        arreglos: 'https://www.youtube.com/embed/AbDqL0KJViM',
+        matrices: 'https://www.youtube.com/embed/HTlE0PDtSwo',
+        funciones: 'https://www.youtube.com/embed/4B0fUjR6aK4',
+        métodos: 'https://www.youtube.com/embed/pXX3c8BloY0',
+        recursividad: 'https://www.youtube.com/embed/t5uJCLP8n1Q',
+        'algoritmos de búsqueda': 'https://www.youtube.com/embed/K4dkp39h6vU',
+        'algoritmos de ordenación': 'https://www.youtube.com/embed/dX0Z8s4ZlC0',
+        'programación dinámica': 'https://www.youtube.com/embed/2k6K7WvA4g0',
+        clases: 'https://www.youtube.com/embed/q9gZ9fjKIC0',
+        objetos: 'https://www.youtube.com/embed/5QOKM8Dob0U',
+        atributos: 'https://www.youtube.com/embed/og5xzGiEYEE',
+        constructores: 'https://www.youtube.com/embed/DNppymy3W8s',
+        encapsulamiento: 'https://www.youtube.com/embed/qh3JIBrSkZ4',
+        herencia: 'https://www.youtube.com/embed/3mGJ2vM5mTM',
+        polimorfismo: 'https://www.youtube.com/embed/6ys9X5CPNw0',
+        abstracción: 'https://www.youtube.com/embed/2zN6V41YQK8',
+        interfaces: 'https://www.youtube.com/embed/1i7LlAVA0Zg',
+        sobrecarga: 'https://www.youtube.com/embed/1tf0R2A9J1c',
+        sobrescritura: 'https://www.youtube.com/embed/ABQH7JSHQ2c',
+        colecciones: 'https://www.youtube.com/embed/SLPqWmYdOmM',
+        excepciones: 'https://www.youtube.com/embed/9M6P3d0D6kg',
+        'principios solid': 'https://www.youtube.com/embed/8nZLqF4E4dQ'
+      },
+      javascript: {
+        default: 'https://www.youtube.com/embed/W6NZfCO5SIk',
+        introducción: 'https://www.youtube.com/embed/W6NZfCO5SIk',
+        variables: 'https://www.youtube.com/embed/KC_2cyV5lzE',
+        'tipos de datos': 'https://www.youtube.com/embed/UUv-yBoT_Zk',
+        'entrada de datos': 'https://www.youtube.com/embed/7rdJUuVSJVU',
+        'salida de datos': 'https://www.youtube.com/embed/potouOs2zEs',
+        operadores: 'https://www.youtube.com/embed/Q1qb3iQuyHY',
+        if: 'https://www.youtube.com/embed/w22mZbp2FWQ',
+        'if else': 'https://www.youtube.com/embed/Lm2altD9Zg0',
+        elif: 'https://www.youtube.com/embed/eA5rgS686xk',
+        switch: 'https://www.youtube.com/embed/6hInd6JbdVw',
+        while: 'https://www.youtube.com/embed/mtN8Xu5K_hc',
+        'do while': 'https://www.youtube.com/embed/GrU9lERMz9U',
+        for: 'https://www.youtube.com/embed/Qb7Faboo778',
+        foreach: 'https://www.youtube.com/embed/afMDRB-s7UA',
+        break: 'https://www.youtube.com/embed/1s1Y3h6X0i0',
+        continue: 'https://www.youtube.com/embed/8mR7j4fT0s0',
+        arreglos: 'https://www.youtube.com/embed/8d8j4e5Q0fA',
+        matrices: 'https://www.youtube.com/embed/1mP0X7ijO7I',
+        funciones: 'https://www.youtube.com/embed/0k-1x9j2q1A',
+        métodos: 'https://www.youtube.com/embed/dUce1UJHMDo',
+        recursividad: 'https://www.youtube.com/embed/6zwG71P9Hj4',
+        'algoritmos de búsqueda': 'https://www.youtube.com/embed/3R8T0b7W9J4',
+        'algoritmos de ordenación': 'https://www.youtube.com/embed/8R2Y4A7kNhw',
+        'programación dinámica': 'https://www.youtube.com/embed/0L3f0M6xO5k',
+        clases: 'https://www.youtube.com/embed/9LH_1NDn2RU',
+        objetos: 'https://www.youtube.com/embed/aoQRQj74Y-k',
+        atributos: 'https://www.youtube.com/embed/Kg5UJ_BVlos',
+        constructores: 'https://www.youtube.com/embed/pIuTL29qOdY',
+        encapsulamiento: 'https://www.youtube.com/embed/5Yb9b7m8b8k',
+        herencia: 'https://www.youtube.com/embed/5P9N2gGm6t0',
+        polimorfismo: 'https://www.youtube.com/embed/8N3Q2Lk2u0Y',
+        abstracción: 'https://www.youtube.com/embed/4d8R9L9tXWg',
+        interfaces: 'https://www.youtube.com/embed/6r0Z3j7N0s0',
+        sobrecarga: 'https://www.youtube.com/embed/4G3V2rM4Iu8',
+        sobrescritura: 'https://www.youtube.com/embed/6m4q6B5fOqQ',
+        colecciones: 'https://www.youtube.com/embed/4s3l2A1S7k0',
+        excepciones: 'https://www.youtube.com/embed/3T1w8r0Q5o0',
+        'principios solid': 'https://www.youtube.com/embed/2h0A2P0Zf0Q'
+      },
+      python: {
+        default: 'https://www.youtube.com/embed/rfscVS0vtbw',
+        introducción: 'https://www.youtube.com/embed/rfscVS0vtbw',
+        variables: 'https://www.youtube.com/embed/IJckkwi9La4',
+        'tipos de datos': 'https://www.youtube.com/embed/22gv7arOT8Q',
+        'entrada de datos': 'https://www.youtube.com/embed/Wd3J3Jh0Nko',
+        'salida de datos': 'https://www.youtube.com/embed/huq14bIRv9Y',
+        operadores: 'https://www.youtube.com/embed/pVrH4CnRwyM',
+        if: 'https://www.youtube.com/embed/tE-a1tH-Iq4',
+        'if else': 'https://www.youtube.com/embed/6M3dVx1T4qk',
+        elif: 'https://www.youtube.com/embed/oN1ZbLnf5k8',
+        'match case': 'https://www.youtube.com/embed/Qstx0UArpH8',
+        while: 'https://www.youtube.com/embed/4U0d1m2r7bA',
+        'do while': 'https://www.youtube.com/embed/yAV2mizEaj8',
+        for: 'https://www.youtube.com/embed/9wY2q0m5F0c',
+        break: 'https://www.youtube.com/embed/8A7e4n6V2pY',
+        continue: 'https://www.youtube.com/embed/3q8B1w0A6u0',
+        arreglos: 'https://www.youtube.com/embed/0M0d6U7l0A0',
+        matrices: 'https://www.youtube.com/embed/1X0f5t8m6q0',
+        funciones: 'https://www.youtube.com/embed/3vH0f4k2Y8U',
+        métodos: 'https://www.youtube.com/embed/pXX3c8BloY0',
+        recursividad: 'https://www.youtube.com/embed/6pQ2m7tN5v8',
+        'algoritmos de búsqueda': 'https://www.youtube.com/embed/4b4k1qM2j7s',
+        'algoritmos de ordenación': 'https://www.youtube.com/embed/7k0f6n3D9rQ',
+        'programación dinámica': 'https://www.youtube.com/embed/0k1Q5Z7p9m0',
+        clases: 'https://www.youtube.com/embed/q9gZ9fjKIC0',
+        objetos: 'https://www.youtube.com/embed/5QOKM8Dob0U',
+        atributos: 'https://www.youtube.com/embed/og5xzGiEYEE',
+        constructores: 'https://www.youtube.com/embed/DNppymy3W8s',
+        encapsulamiento: 'https://www.youtube.com/embed/5H9m1t4p8r0',
+        herencia: 'https://www.youtube.com/embed/9b2z0T5f7kI',
+        polimorfismo: 'https://www.youtube.com/embed/8u0j7P4v1w0',
+        abstracción: 'https://www.youtube.com/embed/4e0b8k2q6s1',
+        interfaces: 'https://www.youtube.com/embed/7q0d4k6v2m0',
+        sobrecarga: 'https://www.youtube.com/embed/6h4G9s2n8b0',
+        sobrescritura: 'https://www.youtube.com/embed/0l4v2F8p5n0',
+        colecciones: 'https://www.youtube.com/embed/3m0q5P8d6g0',
+        excepciones: 'https://www.youtube.com/embed/6u2j7K4m1x0',
+        'principios solid': 'https://www.youtube.com/embed/2w0R6n8m7a0'
+      }
+    };
+  }
+
+  getVideoUrl(courseId, topic) {
+    const courseVideos = this.videos[courseId] || this.videos.java;
+    const normalizedTopic = String(topic || '').trim().toLowerCase();
+    if (!normalizedTopic) return courseVideos.default;
+
+    const directMatch = courseVideos[normalizedTopic];
+    if (directMatch) return directMatch;
+
+    const partialMatch = Object.entries(courseVideos).find(([key]) => normalizedTopic.includes(key) || key.includes(normalizedTopic));
+    return partialMatch ? partialMatch[1] : courseVideos.default;
+  }
+}
+
+export const videoManager = new VideoManager();
